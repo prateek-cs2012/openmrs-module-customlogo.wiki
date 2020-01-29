@@ -13,18 +13,18 @@ Here are the steps to follow on your existing reference application instance:
 5. Configure the logo: After the module is loaded, Go to the manage apps section 
 and add an app with a structure like:
 
-`{
-  "id": "overrideSettings",
-  "extensions": [
-     {
-        "id": "override.configureStandardHeader",
-        "extensionPointId": "org.openmrs.module.appui.header.config",
-        "type": "config",
-        "extensionParams": {
-            "logo-icon-url": "/ms/uiframework/resource/customlogo/image.jpeg"
-        }
-    }
-  ]
+`{ 
+   "id":"overrideSettings",
+   "extensions":[ 
+      { 
+         "id":"override.configureStandardHeader",
+         "extensionPointId":"org.openmrs.module.appui.header.config",
+         "type":"config",
+         "extensionParams":{ 
+            "logo-icon-url":"/ms/uiframework/resource/customlogo/image.jpeg"
+         }
+      }
+   ]
 }`
 
 6. Enjoy your beverage, as the task is complete.
